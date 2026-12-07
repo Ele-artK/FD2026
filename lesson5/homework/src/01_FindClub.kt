@@ -19,6 +19,7 @@ fun findClub(preferences: List<String>, seats: Map<String, Int>): String?{
         val av = seats.getOrDefault(i,0)
         if(av > 0) return i
 
+
     }
     return null
 }

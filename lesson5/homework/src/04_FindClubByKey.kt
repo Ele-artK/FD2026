@@ -14,5 +14,6 @@ package homework5
 fun <K : Any> findClubByKey(preferences: List<K>, seats: Map<K, Int>): K? {
     return preferences.firstOrNull {
         clubKey -> seats.getOrDefault(clubKey, 0) >0
+
     }
 }

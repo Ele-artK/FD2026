@@ -30,4 +30,5 @@ fun hasConsistentSeats(
         val limit = limits.getValue(club)
         rem>=0 && (count+rem==limit)
     }
+
 }
